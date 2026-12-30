@@ -4,7 +4,7 @@
 
 ### ⚡ Data Center Engineer • Infrastructure Architect • Automation Engineer ⚡
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=1000&lines=9%2B+Years+in+Data+Center+Infrastructure;Infrastructure+%2B+Automation+%2B+AI;50%2B+Repositories%2C+Self-Hosted+%26+Running;Building+Reliable+%26+Scalable+Systems" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=1000&lines=9%2B+Years+in+Data+Center+Infrastructure;Infrastructure+%2B+Automation+%2B+AI;70%2B+Repositories%2C+Self-Hosted+%26+Running;Building+Reliable+%26+Scalable+Systems" />
 
 </p>
 
@@ -20,7 +20,7 @@
 
 Data Center Engineer with **9+ years of hands-on experience** designing, deploying, and operating enterprise infrastructure — facilities, virtualization, networks, and the automation that keeps it all running.
 
-I don't just keep the lights on: I **build the software** operations run on. 50+ repositories (mostly private) spanning infrastructure tooling, AI platforms, automation bots, mobile apps, and full-stack systems — much of it self-hosted on my own hardware.
+I don't just keep the lights on: I **build the software** operations run on. 70+ repositories (mostly private) spanning infrastructure tooling, AI platforms, automation bots, mobile apps, and full-stack systems — much of it self-hosted on my own hardware.
 
 - 🔧 **Core craft:** data center infrastructure — power/UPS, virtualization, networking, monitoring
 - 💻 **Builder:** full-stack development — TypeScript, Python, Flutter, Docker
@@ -38,7 +38,6 @@ Infrastructure + Automation + Monitoring + Cloud + AI
 | Project | What it is |
 |---|---|
 | **Audira-YT** *(private)* | YouTube automation + Telegram bot — metadata QC, multi-channel alerts, daily reports |
-| **AUDIRA-NetOps-AI** *(private)* | AI chat for network operations — monorepo with local model routing |
 | **AUDIRA-DCOS** *(private)* | Flutter ops app for data centers — biometric + GPS attendance, dashboards, war-room (v2.2.3) |
 | **AUDIRA-KOMIK-MDA** *(private)* | Comics/anime streaming platform — scrapers, Discord integration, production deploy pipeline |
 | **AUDIRA-BOT-DC** *(private)* | Enterprise bot management suite — WhatsApp + Telegram, React dashboard, Fastify API |
@@ -49,6 +48,7 @@ Infrastructure + Automation + Monitoring + Cloud + AI
 
 | Project | Description |
 |---|---|
+| [AUDIRA-NetOps-AI](https://github.com/Audira141415/AUDIRA-NetOps-AI) | AI chat for network operations — monorepo with local model routing |
 | [AUDIRA-ROUTET](https://github.com/Audira141415/AUDIRA-ROUTET) | OpenAI-compatible AI API router — tiered provider fallback, web dashboard, 11-language i18n |
 | [AUDIRA-MAIL-OS](https://github.com/Audira141415/AUDIRA-MAIL-OS) | AI-assisted email platform — microservices monorepo (Next.js, NestJS, BullMQ) |
 | [AUDIRA-API-KOMIK](https://github.com/Audira141415/AUDIRA-API-KOMIK) | Comics catalog REST API — Express, MongoDB, Redis, scraper workers, Jest tests |
