@@ -51,12 +51,3 @@ I have 9+ years of hands-on experience running enterprise infrastructure: facili
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 
 </p>
-
-## GitHub Analytics
-
-<p align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Audira141415&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Audira141415&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-
-</p>
