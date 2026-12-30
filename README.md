@@ -16,11 +16,28 @@ I have 9+ years of hands-on experience running enterprise infrastructure: facili
 | **Linux & monitoring** | Ubuntu Server, hardening, Grafana, Prometheus |
 | **Development** | TypeScript, Python, Flutter, Next.js, NestJS, FastAPI |
 
-## Infrastructure Projects
+## Data Center Applications
+
+**Operations & Facility**
+
+- **AUDIRA-DCOS** *(private)*: data center operations platform with DCIM telemetry, 3D digital twin, shift handover logbook, and a mobile app with biometric + GPS attendance
+- **AUDIRA-APLIKASI-DC** *(private)*: daily checklist app for technicians, covering UPS, MDP, PAC and FSS checks, temperature and humidity, PUE, rack occupancy and photo documentation
+- **AUDIRA-DigitalTwinDC** *(private, MVP)*: 3D rack visualization and status dashboard
+
+**Network**
 
 - **[AUDIRA-NetOps-AI](https://github.com/Audira141415/AUDIRA-NetOps-AI)**: AI chat for network operations, with SSH terminal and MikroTik management
-- **AUDIRA-DCOS** *(private)*: data center operations app with biometric + GPS attendance
-- **AUDIRA-BOT-DC** *(private)*: WhatsApp and Telegram bot management suite
+- **AUDIRA-NSM** *(private)*: switch management for Cisco and Arista, covering VLAN, port map, topology and config backup
+- **AUDIRA-DCNetwork** *(private, in development)*: network fabric, rack and device monitoring platform
+
+**Audit & Compliance**
+
+- **AUDIRA Infrastructure Audit Platform** *(private)*: server, network, rack, power and cooling audits with findings tracking
+- **AUDIT-ISMS** *(private, prototype)*: ISO 27001, SOC 2 and PCI DSS audit management, with risk register and CAPA
+
+**Support & Automation**
+
+- **AUDIRA-BOT-DC** *(private)*: WhatsApp and Telegram bots for ticketing, incident clustering and NOC alerts
 
 ## Other Public Projects
 
