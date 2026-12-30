@@ -25,9 +25,27 @@ I have 9+ years of hands-on experience running enterprise infrastructure: facili
 ## Other Public Projects
 
 - **[AUDIRA-ROUTET](https://github.com/Audira141415/AUDIRA-ROUTET)**: OpenAI-compatible AI API router
-- **[AUDIRA-MAIL-OS](https://github.com/Audira141415/AUDIRA-MAIL-OS)**: AI-assisted email platform
 - **[AUDIRA-QSH](https://github.com/Audira141415/AUDIRA-QSH)**: Quran and prayer times app, offline-first
 - **[AUDIRA-TOOLKIT-PDF](https://github.com/Audira141415/AUDIRA-TOOLKIT-PDF)**: offline PDF toolkit for Windows and Ubuntu
+
+## Comics
+
+- **AUDIRA-KOMIK-MDA** *(private)*: comics and anime reading and streaming platform
+- **[AUDIRA-API-KOMIK](https://github.com/Audira141415/AUDIRA-API-KOMIK)**: comics and anime catalog REST API
+- **AudiraKomik** *(private)*: comics reader app
+
+## Browser Games
+
+| Game | About |
+|---|---|
+| **AUDIRA PLAY** | Launcher portal for all AUDIRA browser games |
+| **AUDIRA SOUL RING** | Open-world cultivation adventure with blocky, donghua-inspired characters |
+| **AUDIRA Mancing** | Interactive fishing game for TikTok LIVE |
+| **Dunia Senja** | Cozy 3D Indonesian village game with farming, fishing and multiplayer rooms |
+| **AUDIRA-LAND** | Persistent 3D city built together by players |
+| **Audira Farm** | 3D animal farm simulation |
+| **Audira Bay** | Cozy 3D island game with changing tides |
+| **Audira Serdadu Plastik** | Toy-soldier squad tactics |
 
 ## Contact
 
