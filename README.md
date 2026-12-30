@@ -70,16 +70,67 @@ I have 9+ years of hands-on experience running enterprise infrastructure: facili
 
 ## Browser Games
 
-| Game | About |
-|---|---|
-| **AUDIRA PLAY** | Launcher portal for all AUDIRA browser games |
-| **AUDIRA SOUL RING** | Open-world cultivation adventure with blocky, donghua-inspired characters |
-| **AUDIRA Mancing** | Interactive fishing game for TikTok LIVE |
-| **Dunia Senja** | Cozy 3D Indonesian village game with farming, fishing and multiplayer rooms |
-| **AUDIRA-LAND** | Persistent 3D city built together by players |
-| **Audira Farm** | 3D animal farm simulation |
-| **Audira Bay** | Cozy 3D island game with changing tides |
-| **Audira Serdadu Plastik** | Toy-soldier squad tactics |
+8 games playable in the browser, all in one place at **[AUDIRA PLAY](https://play.audira.fun/)**. Click a game to play.
+
+<table>
+  <tr>
+    <td width="25%" valign="top">
+      <a href="https://soulring.audira.fun/"><img src="https://play.audira.fun/gambar/soulring-lebar-kecil.webp" width="100%" alt="AUDIRA SOUL RING"></a><br>
+      <a href="https://soulring.audira.fun/"><b>AUDIRA SOUL RING</b></a><br>
+      Open-world cultivation adventure with blocky, donghua-inspired characters
+    </td>
+    <td width="25%" valign="top">
+      <a href="https://senja.audira.fun/"><img src="https://play.audira.fun/gambar/senja-lebar-kecil.webp" width="100%" alt="Dunia Senja"></a><br>
+      <a href="https://senja.audira.fun/"><b>Dunia Senja</b></a><br>
+      Cozy 3D Indonesian village game with farming, fishing and multiplayer rooms
+    </td>
+    <td width="25%" valign="top">
+      <a href="https://land.audira.fun/"><img src="https://play.audira.fun/gambar/land-lebar-kecil.webp" width="100%" alt="AUDIRA-LAND"></a><br>
+      <a href="https://land.audira.fun/"><b>AUDIRA-LAND</b></a><br>
+      Persistent 3D city built together by players
+    </td>
+    <td width="25%" valign="top">
+      <a href="https://raksa.audira.fun/"><img src="https://play.audira.fun/gambar/raksa-lebar-kecil.webp" width="100%" alt="Raksa"></a><br>
+      <a href="https://raksa.audira.fun/"><b>Raksa</b></a><br>
+      Three-nation team battles with robots based on Indonesian wildlife
+    </td>
+  </tr>
+  <tr>
+    <td width="25%" valign="top">
+      <a href="https://farm.audira.fun/"><img src="https://play.audira.fun/gambar/farm-lebar-kecil.webp" width="100%" alt="Audira Farm"></a><br>
+      <a href="https://farm.audira.fun/"><b>Audira Farm</b></a><br>
+      3D animal farm simulation
+    </td>
+    <td width="25%" valign="top">
+      <a href="https://bay.audira.fun/"><img src="https://play.audira.fun/gambar/bay-lebar-kecil.webp" width="100%" alt="Audira Bay"></a><br>
+      <a href="https://bay.audira.fun/"><b>Audira Bay</b></a><br>
+      Cozy 3D island game with changing tides
+    </td>
+    <td width="25%" valign="top">
+      <a href="https://serdadu.audira.fun/"><img src="https://play.audira.fun/gambar/serdadu-lebar-kecil.webp" width="100%" alt="Audira Serdadu Plastik"></a><br>
+      <a href="https://serdadu.audira.fun/"><b>Audira Serdadu Plastik</b></a><br>
+      Toy-soldier squad tactics
+    </td>
+    <td width="25%" valign="top">
+      <a href="https://mancing.audira.fun/"><img src="https://play.audira.fun/gambar/mancing-lebar-kecil.webp" width="100%" alt="AUDIRA Mancing"></a><br>
+      <a href="https://mancing.audira.fun/"><b>AUDIRA Mancing</b></a><br>
+      Interactive fishing game for TikTok LIVE
+    </td>
+  </tr>
+</table>
+
+<details>
+<summary><b>Coming soon (5)</b></summary>
+
+| Game | Platform | About |
+|---|---|---|
+| **[Audira Dunia Sempurna](https://play.audira.fun/game/dunia)** | Browser | Open-world adventure with six races, relighting lanterns in a world covered by fog |
+| **[Audira Dino](https://play.audira.fun/game/dino)** | Browser | Grow and evolve a dinosaur to claim the last cave before the meteor falls |
+| **[Audira Rimba](https://play.audira.fun/game/rimba)** | Browser | Befriend forest creatures by copying the rhythm of their calls (early stage) |
+| **[Starbloom Market](https://play.audira.fun/game/starbloom)** | Roblox | Gardening and roadside market game where weather mutates crops |
+| **[Soul Ring Roblox](https://play.audira.fun/game/soulring-roblox)** | Roblox | Multiplayer cultivation action RPG |
+
+</details>
 
 <img src="./assets/divider.svg" width="100%" alt="">
 
